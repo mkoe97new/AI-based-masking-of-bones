@@ -8,7 +8,7 @@
         "Testing": "not",
         "SummaryLogDir": "results",
         "Network": {
-            "Epochs": 1,
+            "Epochs": 60,
             "Dropout": true,
             "DropoutRate": 0.2,
             "Initializer": "he",

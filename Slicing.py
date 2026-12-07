@@ -231,7 +231,7 @@ class Slicing:
                 continue
 
             candidate_indices.append(i)
-            errors.append(1 - self.dice_per_class(pred_slice, gt_slice))
+            errors.append(np.count_nonzero(pred_slice != gt_slice))
 
         print("pred shape worst slice extraction:", pred_image_voxel.shape)
         print("gt shape worst slice extraction:  ", gt_image_voxel.shape)
@@ -239,9 +239,9 @@ class Slicing:
         candidate_indices = np.array(candidate_indices, dtype=int)
         errors = np.array(errors)
 
-        order = np.argsort(errors)[::-1][:self.slicing_amount]  # positions of the worst, worst first
-        worst_indices = candidate_indices[order]  # real slice numbers
-        worst_errors = errors[order]  # their errors, same order
+        order = np.argsort(errors)[::-1][:self.slicing_amount]
+        worst_indices = candidate_indices[order]
+        worst_errors = errors[order]
 
         self.save_slice_metrics(
             pred_image_voxel, gt_image_voxel, worst_indices,

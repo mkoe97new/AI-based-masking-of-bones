@@ -3,8 +3,7 @@
         "BaseDirectory": null,
         "InputDirectory": "train_images",
         "TrainDirectory": "train_images_random",
-        "TestDirectory": "test_images",
-        "PredDirectory": "pred_images"
+        "TestDirectory": "test_images"
     },
     "Settings": {
         "Method": "generate_random",

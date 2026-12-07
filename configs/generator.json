@@ -3,8 +3,7 @@
         "BaseDirectory": null,
         "InputDirectory": "project_images_3d",
         "TrainDirectory": "train_images",
-        "TestDirectory": "test_images",
-        "PredDirectory": "pred_images"
+        "TestDirectory": "test_images"
     },
     "Settings": {
         "Method": "generate",
@@ -19,6 +18,6 @@
         "ZeroMaxPercentage": 0.4,
         "RetryAmount": 30,
         "FgPatchesPercentage": 0.7,
-        "TrainSamples": 5
+        "TrainSamples": 6000
     }
 }

@@ -1,0 +1,19 @@
+{
+    "ProjectName": "VNet",
+    "Settings": {
+        "ModelName": "train_new_007_60e_1d_bloss_rimg_diffini_diff_act_all",
+        "SegmentationClasses": [0,1,2],
+        "SlicingWorstImage": true,
+        "SelectWorstSlices": true,
+        "SlicingAmount": 10,
+        "ShowWrongPixels": true,
+        "Axis": [1],
+        "NoEmpty": true,
+        "SummaryLogDir": "results",
+        "SlicingDir": "slicing",
+        "Network": {
+            "NetworkSavingPath": "model/",
+            "ExistingModel": "model_epoch60.keras"
+        }
+    }
+}

@@ -50,3 +50,6 @@ project_images_3d_some/
 train_images/
 test_images/
 results/
+slicing/random_worst40/
+Extra/
+Poster_all/

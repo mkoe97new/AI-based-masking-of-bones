@@ -9,7 +9,7 @@
         "Network": {
             "ActivationFunction": "relu",
             "NetworkSavingPath": "model/",
-            "ExistingModel": "model_epoch0.keras"
+            "ExistingModel": "model_epoch60.keras"
         }
     }
 }
